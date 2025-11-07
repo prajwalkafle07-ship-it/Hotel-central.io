@@ -1,0 +1,178 @@
+/* ==============================
+   FONT & RESET
+============================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ==============================
+   ROOT COLORS
+============================== */
+:root {
+  --bg-light: #f4f4f4;
+  --bg-dark: #0f0f0f;
+  --text-light: #222;
+  --text-dark: #fff;
+  --accent: #d9534f;
+  --card-light: #fff;
+  --card-dark: #1c1c1c;
+  --shadow-light: rgba(0, 0, 0, 0.1);
+  --shadow-dark: rgba(255, 255, 255, 0.05);
+}
+
+/* ==============================
+   BODY
+============================== */
+body {
+  background-color: var(--bg-light);
+  color: var(--text-light);
+  line-height: 1.6;
+  transition: background 0.4s, color 0.4s;
+}
+
+/* ==============================
+   CONTAINER
+============================== */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* ==============================
+   HEADER
+============================== */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* ==============================
+   TOGGLE BUTTON
+============================== */
+.toggle-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.toggle-btn:hover {
+  background: #b8443f;
+}
+
+/* ==============================
+   CATEGORY BOX
+============================== */
+.category {
+  background: var(--card-light);
+  color: var(--text-light);
+  border-radius: 12px;
+  box-shadow: 0 2px 10px var(--shadow-light);
+  padding: 20px;
+  margin-bottom: 30px;
+  transition: background 0.4s, color 0.4s, box-shadow 0.4s;
+}
+
+.category h2 {
+  text-align: center;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* ==============================
+   TABLE STYLING
+============================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+}
+
+td:nth-child(2) {
+  text-align: right;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+footer {
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 60px;
+}
+
+/* ==============================
+   DARK MODE
+============================== */
+body.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+body.dark .category {
+  background: var(--card-dark);
+  color: var(--text-dark);
+  box-shadow: 0 0 10px var(--shadow-dark);
+}
+
+body.dark header p {
+  color: #bbb;
+}
+
+body.dark table th {
+  background-color: #222;
+  color: #ddd;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2rem;
+  }
+  .toggle-btn {
+    top: 10px;
+    right: 10px;
+    padding: 8px 15px;
+  }
+  td, th {
+    font-size: 0.95rem;
+  }
+}
